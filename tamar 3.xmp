@@ -1,0 +1,228 @@
+<x:xmpmeta xmlns:x="adobe:ns:meta/" x:xmptk="Adobe XMP Core 7.0-c000 1.000000, 0000/00/00-00:00:00        ">
+ <rdf:RDF xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+  <rdf:Description rdf:about=""
+    xmlns:crs="http://ns.adobe.com/camera-raw-settings/1.0/"
+   crs:PresetType="Normal"
+   crs:Cluster=""
+   crs:UUID="B24C9D1C6919774D9A0DCFA70F7CA34E"
+   crs:SupportsAmount2="True"
+   crs:SupportsAmount="True"
+   crs:SupportsColor="True"
+   crs:SupportsMonochrome="True"
+   crs:SupportsHighDynamicRange="True"
+   crs:SupportsNormalDynamicRange="True"
+   crs:SupportsSceneReferred="True"
+   crs:SupportsOutputReferred="True"
+   crs:RequiresRGBTables="False"
+   crs:CameraModelRestriction=""
+   crs:Copyright=""
+   crs:ContactInfo=""
+   crs:Version="17.2"
+   crs:CompatibleVersion="268435456"
+   crs:ProcessVersion="15.4"
+   crs:WhiteBalance="Custom"
+   crs:Temperature="5750"
+   crs:Tint="+12"
+   crs:Exposure2012="+0.41"
+   crs:Contrast2012="+54"
+   crs:Highlights2012="+49"
+   crs:Shadows2012="+61"
+   crs:Whites2012="-31"
+   crs:Blacks2012="+38"
+   crs:Texture="0"
+   crs:Clarity2012="-26"
+   crs:Dehaze="0"
+   crs:Vibrance="-2"
+   crs:Saturation="+34"
+   crs:ParametricShadows="0"
+   crs:ParametricDarks="0"
+   crs:ParametricLights="0"
+   crs:ParametricHighlights="0"
+   crs:ParametricShadowSplit="25"
+   crs:ParametricMidtoneSplit="50"
+   crs:ParametricHighlightSplit="75"
+   crs:Sharpness="37"
+   crs:SharpenRadius="+1.0"
+   crs:SharpenDetail="25"
+   crs:SharpenEdgeMasking="0"
+   crs:LuminanceSmoothing="0"
+   crs:ColorNoiseReduction="0"
+   crs:HueAdjustmentRed="-37"
+   crs:HueAdjustmentOrange="0"
+   crs:HueAdjustmentYellow="0"
+   crs:HueAdjustmentGreen="+38"
+   crs:HueAdjustmentAqua="-24"
+   crs:HueAdjustmentBlue="-19"
+   crs:HueAdjustmentPurple="-100"
+   crs:HueAdjustmentMagenta="0"
+   crs:SaturationAdjustmentRed="+1"
+   crs:SaturationAdjustmentOrange="+15"
+   crs:SaturationAdjustmentYellow="+81"
+   crs:SaturationAdjustmentGreen="+92"
+   crs:SaturationAdjustmentAqua="-78"
+   crs:SaturationAdjustmentBlue="-36"
+   crs:SaturationAdjustmentPurple="-100"
+   crs:SaturationAdjustmentMagenta="0"
+   crs:LuminanceAdjustmentRed="+33"
+   crs:LuminanceAdjustmentOrange="+25"
+   crs:LuminanceAdjustmentYellow="+75"
+   crs:LuminanceAdjustmentGreen="+5"
+   crs:LuminanceAdjustmentAqua="+63"
+   crs:LuminanceAdjustmentBlue="+53"
+   crs:LuminanceAdjustmentPurple="+100"
+   crs:LuminanceAdjustmentMagenta="0"
+   crs:SplitToningShadowHue="38"
+   crs:SplitToningShadowSaturation="4"
+   crs:SplitToningHighlightHue="235"
+   crs:SplitToningHighlightSaturation="7"
+   crs:SplitToningBalance="0"
+   crs:ColorGradeMidtoneHue="0"
+   crs:ColorGradeMidtoneSat="0"
+   crs:ColorGradeShadowLum="0"
+   crs:ColorGradeMidtoneLum="0"
+   crs:ColorGradeHighlightLum="0"
+   crs:ColorGradeBlending="100"
+   crs:ColorGradeGlobalHue="0"
+   crs:ColorGradeGlobalSat="0"
+   crs:ColorGradeGlobalLum="0"
+   crs:AutoLateralCA="0"
+   crs:LensProfileEnable="1"
+   crs:LensManualDistortionAmount="0"
+   crs:VignetteAmount="0"
+   crs:DefringePurpleAmount="0"
+   crs:DefringePurpleHueLo="30"
+   crs:DefringePurpleHueHi="70"
+   crs:DefringeGreenAmount="0"
+   crs:DefringeGreenHueLo="40"
+   crs:DefringeGreenHueHi="60"
+   crs:PerspectiveUpright="0"
+   crs:PerspectiveVertical="0"
+   crs:PerspectiveHorizontal="0"
+   crs:PerspectiveRotate="0.0"
+   crs:PerspectiveAspect="0"
+   crs:PerspectiveScale="100"
+   crs:PerspectiveX="0.00"
+   crs:PerspectiveY="0.00"
+   crs:GrainAmount="0"
+   crs:PostCropVignetteAmount="0"
+   crs:ShadowTint="0"
+   crs:RedHue="+31"
+   crs:RedSaturation="-8"
+   crs:GreenHue="0"
+   crs:GreenSaturation="-60"
+   crs:BlueHue="-47"
+   crs:BlueSaturation="-69"
+   crs:HDREditMode="0"
+   crs:CurveRefineSaturation="100"
+   crs:OverrideLookVignette="False"
+   crs:ToneCurveName2012="Custom"
+   crs:LensProfileSetup="LensDefaults"
+   crs:HasSettings="True"
+   crs:CropConstrainToWarp="0"
+   crs:AsShotTemperature="5050"
+   crs:AsShotTint="14">
+   <crs:Name>
+    <rdf:Alt>
+     <rdf:li xml:lang="x-default">tamar 3</rdf:li>
+    </rdf:Alt>
+   </crs:Name>
+   <crs:ShortName>
+    <rdf:Alt>
+     <rdf:li xml:lang="x-default"/>
+    </rdf:Alt>
+   </crs:ShortName>
+   <crs:SortName>
+    <rdf:Alt>
+     <rdf:li xml:lang="x-default"/>
+    </rdf:Alt>
+   </crs:SortName>
+   <crs:Group>
+    <rdf:Alt>
+     <rdf:li xml:lang="x-default">סרטון</rdf:li>
+    </rdf:Alt>
+   </crs:Group>
+   <crs:Description>
+    <rdf:Alt>
+     <rdf:li xml:lang="x-default"/>
+    </rdf:Alt>
+   </crs:Description>
+   <crs:ToneCurvePV2012>
+    <rdf:Seq>
+     <rdf:li>0, 29</rdf:li>
+     <rdf:li>26, 40</rdf:li>
+     <rdf:li>67, 71</rdf:li>
+     <rdf:li>134, 134</rdf:li>
+     <rdf:li>252, 234</rdf:li>
+    </rdf:Seq>
+   </crs:ToneCurvePV2012>
+   <crs:ToneCurvePV2012Red>
+    <rdf:Seq>
+     <rdf:li>0, 0</rdf:li>
+     <rdf:li>30, 11</rdf:li>
+     <rdf:li>71, 51</rdf:li>
+     <rdf:li>119, 122</rdf:li>
+     <rdf:li>182, 196</rdf:li>
+     <rdf:li>255, 255</rdf:li>
+    </rdf:Seq>
+   </crs:ToneCurvePV2012Red>
+   <crs:ToneCurvePV2012Green>
+    <rdf:Seq>
+     <rdf:li>0, 0</rdf:li>
+     <rdf:li>28, 9</rdf:li>
+     <rdf:li>120, 124</rdf:li>
+     <rdf:li>181, 198</rdf:li>
+     <rdf:li>255, 255</rdf:li>
+    </rdf:Seq>
+   </crs:ToneCurvePV2012Green>
+   <crs:ToneCurvePV2012Blue>
+    <rdf:Seq>
+     <rdf:li>0, 0</rdf:li>
+     <rdf:li>24, 11</rdf:li>
+     <rdf:li>83, 70</rdf:li>
+     <rdf:li>119, 122</rdf:li>
+     <rdf:li>183, 200</rdf:li>
+     <rdf:li>255, 255</rdf:li>
+    </rdf:Seq>
+   </crs:ToneCurvePV2012Blue>
+   <crs:PointColors>
+    <rdf:Seq>
+     <rdf:li>3.773960, 0.186652, 0.493173, 0.990000, 1.000000, -0.690000, 0.500000, 0.000000, 0.330000, 0.670000, 1.000000, 0.000000, 0.010000, 0.370000, 0.920000, 0.000000, 0.550000, 0.910000, 1.000000</rdf:li>
+     <rdf:li>5.925900, 0.228069, 0.550635, 0.000000, 0.390000, 0.000000, 0.500000, 0.000000, 0.330000, 0.670000, 1.000000, 0.000000, 0.050000, 0.410000, 0.960000, 0.040000, 0.590000, 0.950000, 1.000000</rdf:li>
+     <rdf:li>0.494031, 0.707343, 0.372177, 0.000000, -0.240000, 0.240000, 0.500000, 0.000000, 0.330000, 0.670000, 1.000000, 0.000000, 0.530000, 0.890000, 1.000000, 0.000000, 0.460000, 0.820000, 1.000000</rdf:li>
+    </rdf:Seq>
+   </crs:PointColors>
+   <crs:LensBlur
+    crs:Version="1"
+    crs:Active="false"
+    crs:ImageOrientation="0"
+    crs:FocalRange="0 0 100 100"
+    crs:BlurAmount="50"
+    crs:BokehShape="0"
+    crs:BokehShapeDetail="0"
+    crs:HighlightsThreshold="50"
+    crs:HighlightsBoost="50"
+    crs:CatEyeAmount="0"
+    crs:CatEyeScale="100"
+    crs:BokehAspect="0"
+    crs:BokehRotation="0"
+    crs:SphericalAberration="0"/>
+   <crs:Look>
+    <rdf:Description
+     crs:Name="Adobe Color"
+     crs:Amount="1"
+     crs:UUID="B952C231111CD8E0ECCF14B86BAA7077"
+     crs:SupportsAmount="false"
+     crs:SupportsMonochrome="false"
+     crs:SupportsOutputReferred="false"
+     crs:Copyright="© 2018 Adobe Systems, Inc."
+     crs:Stubbed="true">
+    <crs:Group>
+     <rdf:Alt>
+      <rdf:li xml:lang="x-default">Profiles</rdf:li>
+     </rdf:Alt>
+    </crs:Group>
+    </rdf:Description>
+   </crs:Look>
+  </rdf:Description>
+ </rdf:RDF>
+</x:xmpmeta>
